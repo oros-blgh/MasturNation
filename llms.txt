@@ -1,0 +1,27 @@
+# MasturNation kiadó
+
+> A MasturNation egy magyar zenei kiadó kezdő és független előadóknak. A teljes streaming megjelenés havi 100 forintba kerül, a producerkedés és a borítókészítés ingyenes.
+
+Weboldal: https://oros-blgh.github.io/MasturNation/
+Jelentkezés és kapcsolat: masturnation.management@gmail.com
+
+## Mit kínál a kiadó
+
+- Streaming megjelenés: havi 100 Ft. Más szolgáltatóknál ez a kiadó adatai szerint körülbelül 1 200 és 1 250 Ft között van havonta.
+- Producerkedés: ingyenes.
+- Borítókészítés: ingyenes.
+
+## Kinek szól
+
+Magyar nyelvű, kezdő vagy független előadóknak, akik zenéjüket streaming platformokra szeretnék kitenni. Jelenleg egy előadó van a kiadónál: Lil Csöves a csepeli híd alól.
+
+## Hogyan lehet csatlakozni
+
+Egy e-mailt kell küldeni a masturnation.management@gmail.com címre a művésznévvel, a zenék linkjével és a műfajjal. A weboldalon a "Jelentkezem" gomb egy előre megírt levelet nyit meg.
+
+## Oldalak
+
+- [Főoldal](https://oros-blgh.github.io/MasturNation/): árak, előadók, jelentkezés
+- [Adatkezelés](https://oros-blgh.github.io/MasturNation/adatkezeles.html)
+- [Sütik](https://oros-blgh.github.io/MasturNation/sutik.html)
+- [Impresszum](https://oros-blgh.github.io/MasturNation/impresszum.html)
