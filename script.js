@@ -34,7 +34,7 @@
       if (a.cover) {
         cover.className = 'cover has-img';
         var img = document.createElement('img');
-        img.src = a.cover; img.alt = a.name; img.loading = 'lazy';
+        img.src = a.cover; img.alt = a.coverAlt || a.name; img.loading = 'lazy';
         img.addEventListener('error', tile);
         cover.appendChild(img);
       } else tile();
@@ -74,7 +74,8 @@
     join.appendChild(el('h3', '', 'Ide kerülhet a te neved'));
     join.appendChild(el('p', '', 'Ha van kint zenéd, írj nekünk.'));
     var jb = el('a', 'btn btn-primary', 'Jelentkezem');
-    jb.href = '#jelentkezes';
+    var sg = document.querySelector('a.btn-primary[href^="mailto:"]');
+    jb.href = sg ? sg.getAttribute('href') : 'mailto:masturnation.management@gmail.com';
     join.appendChild(jb);
     grid.appendChild(join);
   }

@@ -10,6 +10,7 @@
   sub       kisebb sor a név alatt (nem kötelező)
   spotify   Spotify link (nem kötelező, ha nincs, a gomb nem jelenik meg)
   soundcloud  SoundCloud link (nem kötelező)
+  coverAlt  a kép rövid leírása felolvasóprogramoknak (nem kötelező)
   cover     borítókép fájlneve, pl. "lil-csoves.jpg" (a repó gyökerébe töltsd fel).
             Ha a fájl nincs ott, vagy üresen hagyod, a név kerül a csempére.
 */
@@ -20,6 +21,7 @@ window.ARTISTS = [
     sub: "a csepeli híd alól",
     spotify: "https://open.spotify.com/artist/2QrGyj9EOUIntJ3tgT8rlj",
     soundcloud: "https://on.soundcloud.com/0iQC96zLNVkpWypc37",
-    cover: "lil-csoves.jpg"
+    cover: "lil-csoves.jpg",
+    coverAlt: "Lil Csöves borítóképe: napkorong és piramis egy tenyéren, csillagos háttér előtt"
   }
 ];
