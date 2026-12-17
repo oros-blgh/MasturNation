@@ -35,7 +35,7 @@
   }
 
   function btn(label, cls, onclick) {
-    var b = el('button', 'btn btn-outline btn-sm ' + (cls || ''), label);
+    var b = el('button', 'btn btn-line btn-sm ' + (cls || ''), label);
     b.type = 'button';
     b.addEventListener('click', onclick);
     return b;
@@ -46,12 +46,14 @@
     banner = el('section', 'consent');
     banner.setAttribute('aria-label', 'Süti beállítások');
     banner.hidden = !!state;
-    banner.appendChild(el('h2', 'consent-title', 'Sütik és külső tartalom'));
+    var copy = el('div', 'consent-copy');
+    copy.appendChild(el('h2', 'consent-title', 'Sütik és külső tartalom'));
     var p = el('p', 'consent-text', 'Az oldal alapból nem követ, és nem tölt be semmit másoktól. A működéshez csak a döntésedet tároljuk el a böngésződben. Ha engedélyezed, betöltjük a Spotify lejátszót, és ezzel a Spotify is kap adatot rólad. ');
     var more = el('a', '', 'Süti tájékoztató');
     more.href = 'sutik.html';
     p.appendChild(more); p.appendChild(document.createTextNode('.'));
-    banner.appendChild(p);
+    copy.appendChild(p);
+    banner.appendChild(copy);
     var row = el('div', 'consent-actions');
     row.appendChild(btn('Csak a szükséges', '', function () { save(false); }));
     row.appendChild(btn('Mindet engedélyezem', '', function () { save(true); }));
