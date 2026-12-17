@@ -153,8 +153,8 @@
     function paint(v) {
       var r = v.map(Math.round);
       eO.textContent = fmt(r[0]) + ' Ft';
-      eT.textContent = 'kb. ' + fmt(r[1]) + '–' + fmt(r[2]) + ' Ft';
-      eS.textContent = 'kb. ' + fmt(r[3]) + '–' + fmt(r[4]) + ' Ft';
+      eT.textContent = fmt(r[1]) + ' és ' + fmt(r[2]) + ' Ft között';
+      eS.textContent = fmt(r[3]) + ' és ' + fmt(r[4]) + ' Ft között';
     }
     function update() {
       var n = +range.value, to = target(n);
@@ -195,7 +195,7 @@
   $$('[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {
       var text = b.getAttribute('data-copy');
-      var done = function (ok) { say(ok ? 'Az e-mail cím másolva' : 'Nem sikerült másolni, jelöld ki kézzel'); };
+      var done = function (ok) { say(ok ? 'Átmásolva' : 'Nem sikerült, jelöld ki kézzel'); };
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
       } else done(fallbackCopy(text));
